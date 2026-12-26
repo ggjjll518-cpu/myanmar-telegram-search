@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>缅甸 Telegram 多语言搜索机器人｜Myanmar Telegram Search Bot</title>
+  <meta name="description" content="缅甸 Telegram 多语言综合搜索机器人介绍，支持中文、英文、缅甸语界面，提供群组、频道及多媒体资源搜索、分类导航和资源投稿。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://ggjjll518-cpu.github.io/myanmar-telegram-search/">
+  <meta property="og:title" content="缅甸 Telegram 多语言搜索机器人">
+  <meta property="og:description" content="支持中文、英文、缅甸语的 Telegram 搜索与资源导航介绍。">
+  <meta property="og:url" content="https://ggjjll518-cpu.github.io/myanmar-telegram-search/">
+  <meta name="theme-color" content="#101010">
+  <style>
+    :root{--bg:#0c0c0d;--panel:#151515;--gold:#d8b45a;--muted:#b9b3a5;--line:#393225;--white:#f5f1e8}
+    *{box-sizing:border-box} body{margin:0;background:radial-gradient(ellipse at top,#211b10 0,#0c0c0d 55%);color:var(--white);font-family:Arial,"Noto Sans Myanmar",sans-serif;line-height:1.75}
+    a{color:var(--gold)} .wrap{max-width:1080px;margin:auto;padding:28px 20px 60px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px}
+    .brand{font-weight:700;letter-spacing:.08em;color:var(--gold)} .langs{display:flex;gap:8px}
+    button{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:8px 13px;border-radius:7px;cursor:pointer}
+    button.active,button:hover{background:var(--gold);color:#17130a}
+    .hero{padding:68px 0 44px;text-align:center}.eyebrow{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+    h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:16px 0;color:var(--white)}
+    .lead{max-width:780px;margin:0 auto;color:var(--muted);font-size:17px}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .primary{display:inline-block;background:var(--gold);color:#17130a;text-decoration:none;padding:12px 20px;border-radius:7px;font-weight:700}
+    .secondary{display:inline-block;border:1px solid var(--gold);color:var(--gold);text-decoration:none;padding:11px 20px;border-radius:7px}
+    .notice{margin:24px auto 0;max-width:760px;color:#c9c1af;font-size:13px}
+    section{margin-top:28px;background:rgba(21,21,21,.92);border:1px solid var(--line);border-radius:13px;padding:26px}
+    h2{color:var(--gold);font-size:23px;margin:0 0 14px} h3{color:#ead7a5;margin:18px 0 6px;font-size:17px}
+    p{margin:8px 0;color:#d6d0c4} ul{margin:8px 0;padding-left:22px;color:#d6d0c4}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .tile{border:1px solid var(--line);border-radius:9px;padding:16px;background:#111}
+    .tile strong{color:var(--gold);display:block;margin-bottom:5px}
+    footer{text-align:center;color:#8f8879;font-size:13px;margin-top:28px}
+    [data-lang]{display:none}[data-lang].show{display:block}
+    @media(max-width:600px){.hero{padding:48px 0 30px}section{padding:20px}.wrap{padding-left:14px;padding-right:14px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">MYANMAR · TELEGRAM SEARCH</div>
+    <nav class="langs" aria-label="Language">
+      <button class="active" data-set-lang="zh">中文</button>
+      <button data-set-lang="en">English</button>
+      <button data-set-lang="my">မြန်မာ</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="show" data-lang="zh">
+      <div class="hero">
+        <div class="eyebrow">Telegram Myanmar Search</div>
+        <h1>电报缅甸多语言综合搜索机器人</h1>
+        <p class="lead">面向缅甸及多语言用户的 Telegram 搜索与资源导航服务介绍。支持中文、英文和缅甸语界面，帮助用户按关键词、类别和地区查找公开群组、频道及媒体资源。</p>
+        <div class="actions">
+          <a class="primary" href="https://t.me/AISSU_Bot" target="_blank" rel="noopener">备用 AI 搜索</a>
+          <a class="secondary" href="#features">查看功能介绍</a>
+        </div>
+        <p class="notice">说明：当前提供的是项目介绍页面。备用入口为用户提供的 @AISSU_Bot；主搜索机器人入口尚未提供。具体功能、收录范围和可用性以机器人实际运行情况为准。</p>
+      </div>
+      <section id="features"><h2>核心功能</h2><div class="grid">
+        <div class="tile"><strong>三语界面</strong>支持中文、English 与缅甸语切换，菜单和提示随所选语言显示。</div>
+        <div class="tile"><strong>群组与频道搜索</strong>按关键词查找公开 Telegram 群组和频道，并查看名称、人数及跳转入口。</div>
+        <div class="tile"><strong>媒体资源检索</strong>介绍视频、图片和音频资源的关键词检索与投稿流程。</div>
+        <div class="tile"><strong>分类与地区导航</strong>按资源类别及缅甸省邦、城市等地区维度浏览。</div>
+        <div class="tile"><strong>分页与筛选</strong>支持按群组、频道、视频、图片或全部类型筛选，并分页查看结果。</div>
+        <div class="tile"><strong>投稿与审核</strong>介绍公开链接提交、重复检测及管理员审核机制。</div>
+      </div></section>
+      <section><h2>资源分类导航</h2><p>可按项目实际收录情况设置情感交流、美食旅行、新闻资讯、教育学习、影视资源、游戏娱乐、金融投资、编程开发、小说阅读、科技前沿、人工智能、软件工具、招聘求职、动漫、音乐分享等分类。</p></section>
+      <section><h2>缅甸地区筛选</h2><p>地区导航可涵盖仰光、曼德勒、勃固、伊洛瓦底、马圭、实皆、德林达依、内比都，以及掸邦、克钦邦、克耶邦、克伦邦、钦邦、孟邦和若开邦等地区。具体条目以实际数据为准。</p></section>
+      <section><h2>如何使用</h2><ol><li>在 Telegram 中打开备用 AI 搜索入口。</li><li>发送 /start 并按机器人提示选择语言。</li><li>输入关键词，按页面提示查看搜索结果。</li><li>如需提交资源，请遵循机器人当时显示的公开链接和审核规则。</li></ol><p><a href="https://t.me/AISSU_Bot" target="_blank" rel="noopener">打开备用 AI 搜索机器人 @AISSU_Bot</a></p></section>
+      <section><h2>公开信息与使用说明</h2><p>本网站用于介绍 Telegram 搜索与资源导航项目，不代表 Telegram 官方。页面所列功能为项目资料说明，不构成对当前在线状态、收录数量或搜索结果完整性的保证。请仅提交公开、合法且拥有分享权限的内容，并遵守所在地法律及 Telegram 平台规则。</p></section>
+    </div>
+
+    <div data-lang="en">
+      <div class="hero">
+        <div class="eyebrow">Telegram Myanmar Search</div>
+        <h1>Myanmar Multilingual Search Bot on Telegram</h1>
+        <p class="lead">An introduction to a Telegram search and resource-discovery project for Myanmar and multilingual users. The described interface supports Chinese, English and Burmese, with discovery by keyword, category and region.</p>
+        <div class="actions">
+          <a class="primary" href="https://t.me/AISSU_Bot" target="_blank" rel="noopener">Backup AI Search</a>
+          <a class="secondary" href="#features-en">Explore Features</a>
+        </div>
+        <p class="notice">This is an informational project page. The backup link @AISSU_Bot was supplied by the site owner. The primary search-bot link has not yet been provided. Availability and features depend on the bot's actual operation.</p>
+      </div>
+      <section id="features-en"><h2>Key Features</h2><div class="grid">
+        <div class="tile"><strong>Three Languages</strong>Language selection for Chinese, English and Burmese.</div>
+        <div class="tile"><strong>Group & Channel Search</strong>Keyword discovery of public Telegram groups and channels.</div>
+        <div class="tile"><strong>Media Discovery</strong>Described search and submission workflows for video, image and audio resources.</div>
+        <div class="tile"><strong>Categories & Regions</strong>Browse by resource category and Myanmar state, region or city.</div>
+        <div class="tile"><strong>Filters & Pagination</strong>Filter by group, channel, video, image or all results.</div>
+        <div class="tile"><strong>Submission Review</strong>Public-link submission, duplicate checks and administrator review.</div>
+      </div></section>
+      <section><h2>How to Use</h2><ol><li>Open the backup AI search bot on Telegram.</li><li>Send /start and choose a language if prompted.</li><li>Enter a keyword and follow the bot's instructions.</li><li>Submit only public content you are permitted to share.</li></ol><p><a href="https://t.me/AISSU_Bot" target="_blank" rel="noopener">Open backup bot @AISSU_Bot</a></p></section>
+      <section><h2>Disclaimer</h2><p>This independent website is not affiliated with or endorsed by Telegram. Listed features describe the project materials and are not a guarantee of current availability, index size or completeness. Use the service lawfully and follow Telegram's rules.</p></section>
+    </div>
+
+    <div data-lang="my">
+      <div class="hero">
+        <div class="eyebrow">Telegram Myanmar Search</div>
+        <h1>Telegram မြန်မာ ဘာသာစုံ ရှာဖွေရေး ဘော့</h1>
+        <p class="lead">မြန်မာနှင့် ဘာသာစုံအသုံးပြုသူများအတွက် Telegram ရှာဖွေရေးနှင့် အရင်းအမြစ်လမ်းညွှန် ပရောဂျက်အကြောင်း မိတ်ဆက်ထားသော စာမျက်နှာဖြစ်သည်။ တရုတ်၊ အင်္ဂလိပ်နှင့် မြန်မာဘာသာတို့ကို ဖော်ပြထားသည်။</p>
+        <div class="actions">
+          <a class="primary" href="https://t.me/AISSU_Bot" target="_blank" rel="noopener">အရန် AI ရှာဖွေရေး</a>
+          <a class="secondary" href="#features-my">လုပ်ဆောင်ချက်များ</a>
+        </div>
+        <p class="notice">ဤစာမျက်နှာသည် ပရောဂျက်အကြောင်း မိတ်ဆက်ရန်ဖြစ်သည်။ @AISSU_Bot သည် အရန်လင့်ခ်ဖြစ်ပြီး ပင်မဘော့လင့်ခ်ကို မရရှိသေးပါ။ အမှန်တကယ်အသုံးပြုနိုင်မှုသည် ဘော့၏ လက်ရှိအခြေအနေပေါ် မူတည်သည်။</p>
+      </div>
+      <section id="features-my"><h2>အဓိကလုပ်ဆောင်ချက်များ</h2><div class="grid">
+        <div class="tile"><strong>ဘာသာစကား ၃ မျိုး</strong>တရုတ်၊ အင်္ဂလိပ်နှင့် မြန်မာဘာသာ ရွေးချယ်နိုင်ရန် ဖော်ပြထားသည်။</div>
+        <div class="tile"><strong>အဖွဲ့နှင့် ချန်နယ်ရှာဖွေခြင်း</strong>အများပြည်သူကြည့်ရှုနိုင်သော Telegram အဖွဲ့များနှင့် ချန်နယ်များကို စကားလုံးဖြင့် ရှာဖွေရန် ရည်ရွယ်ထားသည်။</div>
+        <div class="tile"><strong>မီဒီယာရှာဖွေခြင်း</strong>ဗီဒီယို၊ ပုံနှင့် အသံဖိုင်များ ရှာဖွေခြင်းနှင့် တင်သွင်းခြင်းအကြောင်း ဖော်ပြထားသည်။</div>
+        <div class="tile"><strong>အမျိုးအစားနှင့် ဒေသ</strong>အမျိုးအစား၊ ပြည်နယ်၊ တိုင်းဒေသကြီးနှင့် မြို့အလိုက် ကြည့်ရှုရန် ဖော်ပြထားသည်။</div>
+        <div class="tile"><strong>စစ်ထုတ်ခြင်းနှင့် စာမျက်နှာခွဲခြင်း</strong>အဖွဲ့၊ ချန်နယ်၊ ဗီဒီယို၊ ပုံ သို့မဟုတ် အားလုံးကို စစ်ထုတ်နိုင်ရန် ဖော်ပြထားသည်။</div>
+        <div class="tile"><strong>တင်သွင်းခြင်းနှင့် စစ်ဆေးခြင်း</strong>အများပြည်သူလင့်ခ် တင်သွင်းခြင်းနှင့် စီမံခန့်ခွဲသူ စစ်ဆေးခြင်းလုပ်ငန်းစဉ်ကို ဖော်ပြထားသည်။</div>
+      </div></section>
+      <section><h2>အသုံးပြုပုံ</h2><ol><li>Telegram တွင် အရန် AI ရှာဖွေရေးဘော့ကို ဖွင့်ပါ။</li><li>/start ပို့ပြီး ဘော့၏ညွှန်ကြားချက်အတိုင်း ဘာသာစကားရွေးပါ။</li><li>ရှာဖွေလိုသော စကားလုံးကို ပို့ပါ။</li><li>မျှဝေခွင့်ရှိသော အများပြည်သူအကြောင်းအရာများကိုသာ တင်သွင်းပါ။</li></ol><p><a href="https://t.me/AISSU_Bot" target="_blank" rel="noopener">အရန်ဘော့ @AISSU_Bot ကိုဖွင့်ရန်</a></p></section>
+      <section><h2>အသိပေးချက်</h2><p>ဤဝဘ်ဆိုက်သည် Telegram ၏ တရားဝင်ဝဘ်ဆိုက်မဟုတ်ပါ။ ဖော်ပြထားသော လုပ်ဆောင်ချက်များသည် ပရောဂျက်အချက်အလက်များအပေါ် အခြေခံထားပြီး လက်ရှိအသုံးပြုနိုင်မှု သို့မဟုတ် ရလဒ်ပြည့်စုံမှုကို အာမခံခြင်းမဟုတ်ပါ။ သက်ဆိုင်ရာဥပဒေနှင့် Telegram စည်းမျဉ်းများကို လိုက်နာပါ။</p></section>
+    </div>
+  </main>
+  <footer>© 2026 Myanmar Telegram Search Project · Independent project information page</footer>
+</div>
+<script>
+  const buttons = document.querySelectorAll('[data-set-lang]');
+  const panels = document.querySelectorAll('[data-lang]');
+  function setLang(lang){
+    panels.forEach(p=>p.classList.toggle('show',p.dataset.lang===lang));
+    buttons.forEach(b=>b.classList.toggle('active',b.dataset.setLang===lang));
+    document.documentElement.lang = lang==='zh'?'zh-CN':(lang==='my'?'my':'en');
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.setLang)));
+  setLang('zh');
+</script>
+</body>
+</html>
